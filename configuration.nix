@@ -330,7 +330,7 @@
   age.secrets.joshbooks-env.file = ./secrets/joshbooks-env.age;
   age.secrets.mailserver-joshua.file = ./secrets/mailserver-joshua.age;
   age.secrets.mailserver-moe.file = ./secrets/mailserver-moe.age;
-  age.identityPaths = [ "/root/.ssh/id_ed25519" ];
+  age.identityPaths = [ "/root/age_pq.key" ];
 
   # Copy the NixOS configuration file and link it from the resulting system
   # (/run/current-system/configuration.nix). This is useful in case you
