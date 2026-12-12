@@ -281,6 +281,10 @@
       "moe@joshuabaker.me" = {
         hashedPasswordFile = config.age.secrets.mailserver-moe.path;
       };
+      "immich@joshuabaker.me" = {
+        hashedPasswordFile = config.age.secrets.mailserver-immich.path;
+        sendOnly = true;
+      };
     };
 
     storage.path = "/files/vmail";
@@ -330,6 +334,7 @@
   age.secrets.joshbooks-env.file = ./secrets/joshbooks-env.age;
   age.secrets.mailserver-joshua.file = ./secrets/mailserver-joshua.age;
   age.secrets.mailserver-moe.file = ./secrets/mailserver-moe.age;
+  age.secrets.mailserver-immich.file = ./secrets/mailserver-immich.age;
   age.identityPaths = [ "/root/age_pq.key" ];
 
   # Copy the NixOS configuration file and link it from the resulting system
